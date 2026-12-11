@@ -1,0 +1,59 @@
+# Redirect 301 dal sito WordPress precedente (camulenzi.com) al sito nuovo.
+# Generati da docs/MAPPA-URL.md (Fase 8). Per hosting Netlify o Cloudflare Pages.
+# Alternativa per hosting Apache: file .htaccess nella stessa cartella.
+
+# Riposizionamento Fase 11 (2026-12-02): rinomina interna delle pagine Astro,
+# prima della pubblicazione. Targets sotto aggiornati di conseguenza.
+/chi-siamo/                                              /azienda/                                 301
+/servizi/                                                 /competenze/                              301
+/prodotti/*                                               /soluzioni/:splat                         301
+/referenze/*                                              /progetti/:splat                          301
+
+# Pagine principali
+/servizi/paratoie/                                      /soluzioni/paratoie/                      301
+/servizi/valvole/                                        /soluzioni/valvole/                        301
+/servizi/griglie-e-sgrigliatori/                         /soluzioni/griglie-e-sgrigliatori/         301
+/servizi/costruzioni-speciali/                           /soluzioni/costruzioni-speciali/            301
+/servizi/carpenteria-meccanica-e-civile/                 /soluzioni/carpenteria-meccanica-e-civile/  301
+/servizi/porte-portoni-e-cancelli-stagni/                /soluzioni/porte-portoni-e-cancelli-stagni/ 301
+/downloads/                                               /download/                                301
+/thank-you/                                               /contatti/                                301
+
+# Referenze con un contenuto equivalente confermato nel sito nuovo
+/portfolios/valvola-a-farfalla-dn-1200-pn-4-2-2/                                                  /progetti/valvola-a-farfalla-dn-1200-pn-4/                        301
+/portfolios/impianto-a-coclea-da-60-kw/                                                            /progetti/impianto-a-coclea-da-60-kw/                             301
+/portfolios/valvola-a-farfalla-dn-1400-pn-6/                                                       /progetti/valvola-a-farfalla-dn-1400-pn-6/                        301
+/portfolios/coclea-da-55-kw/                                                                       /progetti/coclea-da-55-kw/                                        301
+/portfolios/centrale-idroelettrica-250-kw-navigliaccio-2/                                          /progetti/centrale-idroelettrica-250-kw-navigliaccio/             301
+/portfolios/manutenzione-scarichi-di-fondo-e-paratoia-a-bilanciere-diga-di-rio-pusteria/           /progetti/manutenzione-scarichi-fondo-paratoia-bilanciere-rio-pusteria/ 301
+
+# Referenze senza ancora un contenuto reale confermato nel sito nuovo (vedi docs/MAPPA-URL.md):
+# verso l'indice progetti, invece di una pagina inventata o un 404
+/portfolios/valvola-a-farfalla-dn-1200-pn-4-2/                                                     /progetti/ 301
+/portfolios/n-4-panconi-7-3-mt-x-1-5-mt-cad/                                                       /progetti/ 301
+/portfolios/pancone-e-porta-stagna/                                                                /progetti/ 301
+/portfolios/revisione-paratoie/                                                                    /progetti/ 301
+/portfolios/sgrigliatore-fisso-a-pettine-con-griglia/                                               /progetti/ 301
+/portfolios/sgrigliatore-fisso-e-sgrigliatore-semovente/                                            /progetti/ 301
+/portfolios/passerella-ciclopedonale/                                                               /progetti/ 301
+/portfolios/fondello-a-fondo-bombato/                                                               /progetti/ 301
+/portfolios/imbocco-conico-e-sede-turbina/                                                          /progetti/ 301
+/portfolios/valvola-a-farfalla-dn2200-pn8-c-le-barcis/                                              /progetti/ 301
+/portfolios/adeguamento-organi-idraulici-diga-di-gammauta/                                          /progetti/ 301
+/portfolios/sgrigliatore-automatico-a-fune/                                                         /progetti/ 301
+/portfolios/paratoie-cassa-di-espansione-fibbiana/                                                  /progetti/ 301
+/portfolios/paratoie-camere-dissabbiature-centrale-di-tel/                                          /progetti/ 301
+/portfolios/paratoie-aisi-316l-piazza-san-marco-venezia/                                            /progetti/ 301
+/portfolios/fornitura-in-opera-di-valvole-farfalla-di-testa-condotta-impianti-povo-e-brasa/         /progetti/ 301
+/portfolios/paratoie-belbrolo-e-porto-mantovano/                                                    /progetti/ 301
+/portfolios/cancelli-a-tenuta-stagna-castel-san-giovanni/                                           /progetti/ 301
+/portfolios/ripristino-funzionale-scarichi-di-fondo-diga-di-roccasparvera/                          /progetti/ 301
+/portfolios/manutenzione-paratoie-acqua-campania/                                                   /progetti/ 301
+/portfolios/sgrigliatore-a-fune-per-aeroporto-fiumicino/                                            /progetti/ 301
+
+# Categorie referenze (il sito nuovo non ha un filtro per categoria)
+/portfolio-category/paratoie/                     /progetti/ 301
+/portfolio-category/valvole/                      /progetti/ 301
+/portfolio-category/sgrigliatori/                 /progetti/ 301
+/portfolio-category/costruzioni-speciali/         /progetti/ 301
+/portfolio-category/carpenteria-meccanica-e-civile/ /progetti/ 301
