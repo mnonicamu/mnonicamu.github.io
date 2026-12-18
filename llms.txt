@@ -1,0 +1,78 @@
+# CAMU Lenzi
+
+> Specialisti nella gestione e regolazione dell'acqua per infrastrutture critiche: progettazione, costruzione e installazione di apparecchiature idromeccaniche per dighe, impianti idroelettrici e infrastrutture idriche industriali. Fondata nel 1968 ad Arco (TN); dal 1995 incorpora il know-how delle Officine Meccaniche Lenzi di Trento.
+
+## Azienda
+
+- [Azienda](https://mnonicamu.github.io/azienda/): storia, stabilimento, processo produttivo
+- Sede: Via Aldo Moro 3, 38062 Arco (TN)
+- Telefono: +39 0464 516778
+- Email: info@camulenzi.com
+- Orari: lunedì–venerdì 8:00–17:00
+
+## Soluzioni e prodotti
+
+- [Paratoie](https://mnonicamu.github.io/soluzioni/paratoie/): Regolazione del livello e della portata in canali e opere di presa
+- [Panconi e sistemi di intercettazione](https://mnonicamu.github.io/soluzioni/panconi/): Isolamento di opere di presa, canali e stazioni di pompaggio
+- [Griglie](https://mnonicamu.github.io/soluzioni/griglie/): Protezione di opere di presa e impianti idroelettrici dai materiali flottanti
+- [Sgrigliatori](https://mnonicamu.github.io/soluzioni/griglie-e-sgrigliatori/): Rimozione automatica dei detriti trattenuti dalle griglie di opere di presa e impianti idroelettrici
+- [Valvole](https://mnonicamu.github.io/soluzioni/valvole/): Intercettazione e regolazione di portata su condotte in pressione
+- [Porte e chiusure stagne](https://mnonicamu.github.io/soluzioni/porte-portoni-e-cancelli-stagni/): Chiusura stagna di gallerie e locali tecnici in ambiente idraulico
+- [Carpenteria e apparecchiature speciali](https://mnonicamu.github.io/soluzioni/costruzioni-speciali/): Strutture in acciaio per l’industria e l’edilizia e componenti su misura per impianti idroelettrici
+
+## Settori
+
+- Hydropower e dighe
+- Infrastrutture idriche
+- Acqua industriale e cooling water
+- Refurbishment e sostituzione
+
+## Progetti
+
+- [Adeguamento delle paratoie di Gammauta](https://mnonicamu.github.io/progetti/adeguamento-paratoie-diga-gammauta/): Paratoie a settore da 8.500 × 4.730 mm
+- [Cancelli stagni a Castel San Giovanni](https://mnonicamu.github.io/progetti/cancelli-stagni-castel-san-giovanni/): 7.500 × 3.080 mm e 7.500 × 2.000 mm
+- [Centrale idroelettrica Navigliaccio 2 da 250 kW](https://mnonicamu.github.io/progetti/centrale-idroelettrica-250-kw-navigliaccio/): Turbina Kaplan 250 kW · valvola DN 1400 PN 6
+- [Coclea idroelettrica da 55 kW](https://mnonicamu.github.io/progetti/coclea-da-55-kw/): 55 kW · diametro 3,0 m · lunghezza 7,2 m
+- [Comandi oleodinamici della diga Lago Verde](https://mnonicamu.github.io/progetti/comandi-oleodinamici-diga-lago-verde/): 2 centraline, 2 quadri di comando e UPS a 110 Vcc
+- [Fondello bombato per la diga La Stua](https://mnonicamu.github.io/progetti/fondello-bombato-diga-la-stua/): Fondello S275J0 · controtelaio S355J0 · bypass DN 300 PN 10
+- [Imbocchi conici e componenti per turbine](https://mnonicamu.github.io/progetti/imbocco-conico-sede-turbina/): 4 serie di componenti · imbocchi Ø 5300 mm
+- [Impianto a coclea da 60 kW](https://mnonicamu.github.io/progetti/impianto-a-coclea-da-60-kw/): 60 kW · portata 1,0 m³/s · salto 7,88 m
+- [Manutenzione della diga di Penne](https://mnonicamu.github.io/progetti/manutenzione-elettromeccanica-diga-penne/): Valvole DN 1400 PN 3 e DN 800 PN 10, panconatura H 9,4 m
+- [Nuove apparecchiature per la diga Ostola](https://mnonicamu.github.io/progetti/manutenzione-nuove-installazioni-diga-ostola/): Valvola DN 800, griglia a sacco e pancone con bypass
+- [Rinnovo delle paratoie a Caserta](https://mnonicamu.github.io/progetti/manutenzione-paratoie-caserta/): 8 diaframmi da 2.000 × 2.000 mm con nuovi comandi
+- [Scarichi di fondo e paratoia a bilanciere di Rio Pusteria](https://mnonicamu.github.io/progetti/manutenzione-scarichi-fondo-paratoia-bilanciere-rio-pusteria/): Scarichi di fondo da 4,5 × 4,5 m e paratoia a bilanciere
+- [Panconi per la diga di Pontefiume](https://mnonicamu.github.io/progetti/panconi-diga-pontefiume/): 2 panconature da 7.000 × 6.120 mm
+- [Panconi e griglie per il Bulk Water Supply Project](https://mnonicamu.github.io/progetti/panconi-griglie-bulk-water-manila/): 6 stop log da 4.000 × 1.900 mm e sistemi da 1.800 e 1.200 mm
+- [Panconi e porta stagna per scarichi turbina](https://mnonicamu.github.io/progetti/panconi-porta-stagna-scarichi-turbina/): Panconi 3500 × 1500 e 1900 × 1500 mm · porta 800 × 1250 mm
+- [Quattro panconi sovrapponibili da 7,3 × 1,5 m](https://mnonicamu.github.io/progetti/panconi-sovrapponibili-7300-1500/): 4 panconi · 7300 × 1500 mm ciascuno · posa a bacino pieno
+- [Paratoie antiallagamento Sarzana](https://mnonicamu.github.io/progetti/paratoie-antiallagamento-sarzana/): 9 paratoie a ventola · 3 varchi da 21 × 4 m
+- [Paratoie di Belbrolo e Porto Mantovano](https://mnonicamu.github.io/progetti/paratoie-belbrolo-porto-mantovano/): 4 paratoie, larghezze da 8.000 a 18.800 mm
+- [Paratoie per la cassa di espansione di Fibbiana](https://mnonicamu.github.io/progetti/paratoie-cassa-espansione-fibbiana/): 8 paratoie · 5000 × 2500 mm · battente 3 m
+- [Paratoie cilindriche di Sorio](https://mnonicamu.github.io/progetti/paratoie-cilindriche-sorio/): 2 paratoie da 30 × 4,6 m e 1 da 12 × 5,9 m
+- [Paratoie dei dissabbiatori della centrale di Tel](https://mnonicamu.github.io/progetti/paratoie-dissabbiatori-centrale-tel/): 2 paratoie da 3.000 × 4.000 mm, battente 6 m H₂O
+- [Paratoie e griglie per una torre di raffreddamento](https://mnonicamu.github.io/progetti/paratoie-griglie-cooling-tower-mto/): 30 griglie da 2.450 × 2.400 mm e 18 paratoie da 1.400 × 1.400 mm
+- [Paratoie inox per Piazza San Marco](https://mnonicamu.github.io/progetti/paratoie-inox-piazza-san-marco-venezia/): AISI 316L, battente 2,5 m H₂O, 3 paratoie e 6 panconature
+- [Passerella ciclopedonale da 42 m](https://mnonicamu.github.io/progetti/passerella-ciclopedonale-42m/): 42 × 3,64 × 2,75 m · circa 30 t escluso il tavolato
+- [Sostituzione dei comandi di quattro paratoie da 23 m](https://mnonicamu.github.io/progetti/revisione-quattro-paratoie-23m/): 4 paratoie · 23 × 3,5 m ciascuna
+- [Ripristino degli scarichi di Roccasparvera](https://mnonicamu.github.io/progetti/ripristino-scarichi-fondo-diga-roccasparvera/): 2 paratoie da 3,95 × 3,69 m, aste di comando da 25 m
+- [Sgrigliatore automatico a fune con benna](https://mnonicamu.github.io/progetti/sgrigliatore-automatico-fune-benna/): Semovente a funi · benna a chiusura oleodinamica
+- [Sgrigliatore fisso a pettine con griglia](https://mnonicamu.github.io/progetti/sgrigliatore-fisso-pettine-griglia/): Movimentazione oleodinamica · nastro trasportatore · controllo a ultrasuoni
+- [Sgrigliatore fisso e sgrigliatore semovente](https://mnonicamu.github.io/progetti/sgrigliatore-fisso-semovente/): Fornitura e posa di uno sgrigliatore fisso e uno semovente
+- [Sgrigliatore a fune per Fiumicino](https://mnonicamu.github.io/progetti/sgrigliatore-fune-aeroporto-fiumicino/): Pettine da 1.000 mm, portata 200 kg, monorotaia da 17 m
+- [Valvola a farfalla DN 1200 PN 4,2](https://mnonicamu.github.io/progetti/valvola-a-farfalla-dn-1200-pn-4/): DN 1200 · PN 4,2 · chiusura a contrappeso
+- [Valvola a farfalla DN 1400 PN 6](https://mnonicamu.github.io/progetti/valvola-a-farfalla-dn-1400-pn-6/): DN 1400 · PN 6 · servomotore oleodinamico
+- [Valvola a farfalla DN 900](https://mnonicamu.github.io/progetti/valvola-a-farfalla-dn900/): DN 900 · fornitura e posa
+- [Valvola dissipatrice da 20 pollici con riscaldamento](https://mnonicamu.github.io/progetti/valvola-dissipatrice-20-pollici-anticongelamento/): 20″, Class 150, comando manuale e sistema anticongelamento
+- [Valvola dissipatrice per la diga del Molato](https://mnonicamu.github.io/progetti/valvola-dissipatrice-diga-molato/): Valvola verticale DN 355 con azionamento elettrico
+- [Valvola DN 2.200 PN 8 per Barcis](https://mnonicamu.github.io/progetti/valvola-farfalla-dn2200-pn8-barcis/): DN 2.200 PN 8, comando a servomotore e contrappeso
+- [Valvola DN 800 PN 16 per Forte Buso](https://mnonicamu.github.io/progetti/valvola-farfalla-dn800-pn16-forte-buso/): DN 800 PN 16, doppia eccentricità, acciaio al carbonio
+- [Tre valvole dissipatrici DN 760 PN 6](https://mnonicamu.github.io/progetti/valvole-dissipatrici-dn760-pn6/): 3 valvole DN 760 PN 6 con attuatore elettromeccanico
+- [Valvole Howell Bunger per Kufranja](https://mnonicamu.github.io/progetti/valvole-howell-bunger-kufranja/): DN 1000 PN 10 e DN 500 PN 10
+- [Valvole di testa condotta a Povo e Brasa](https://mnonicamu.github.io/progetti/valvole-testa-condotta-povo-brasa/): DN 900 PN 1,5 e DN 500 PN 1,5
+
+## Altre pagine
+
+- [Competenze](https://mnonicamu.github.io/competenze/)
+- [Settori](https://mnonicamu.github.io/settori/)
+- [Download](https://mnonicamu.github.io/download/)
+- [Contatti](https://mnonicamu.github.io/contatti/)
